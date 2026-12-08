@@ -1,0 +1,6 @@
+hpcflow.sdk.monitoring.outputs.format\_output
+=============================================
+
+.. currentmodule:: hpcflow.sdk.monitoring.outputs
+
+.. autofunction:: format_output

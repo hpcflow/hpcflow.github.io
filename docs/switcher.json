@@ -1,6 +1,11 @@
 [
     {
-        "name": "dev (v0.5.0a3)",
+        "name": "dev (v0.5.0a8)",
+        "version": "0.5.0a8",
+        "url": "/docs/v0.5.0a8/"
+    },
+    {
+        "name": "v0.5.0a3",
         "version": "0.5.0a3",
         "url": "/docs/v0.5.0a3/"
     },

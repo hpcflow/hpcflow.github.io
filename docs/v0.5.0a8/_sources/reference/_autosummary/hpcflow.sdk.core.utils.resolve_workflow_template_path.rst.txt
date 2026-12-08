@@ -1,0 +1,6 @@
+hpcflow.sdk.core.utils.resolve\_workflow\_template\_path
+========================================================
+
+.. currentmodule:: hpcflow.sdk.core.utils
+
+.. autofunction:: resolve_workflow_template_path
