@@ -1,0 +1,6 @@
+hpcflow.sdk.environment\_checks.PythonEnvironmentCheckError
+===========================================================
+
+.. currentmodule:: hpcflow.sdk.environment_checks
+
+.. autoexception:: PythonEnvironmentCheckError
